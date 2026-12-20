@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.nodehelix/nodehelix",
+  "title": "NodeHelix",
+  "description": "Deploy and manage VPS servers, generate AI images and video, and run chat models from chat.",
+  "version": "1.0.0",
+  "websiteUrl": "https://nodehelix.io",
+  "remotes": [{ "type": "streamable-http", "url": "https://nodehelix.io/mcp" }]
+}
