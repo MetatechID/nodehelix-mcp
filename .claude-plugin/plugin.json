@@ -1,0 +1,13 @@
+{
+  "name": "nodehelix",
+  "version": "1.0.0",
+  "description": "Host the project in your repository on a NodeHelix cloud server: server size and ports from the code, firewall check, and server health.",
+  "author": { "name": "NodeHelix by Metatech", "url": "https://nodehelix.io" },
+  "homepage": "https://nodehelix.io/docs",
+  "repository": "https://github.com/MetatechID/nodehelix-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://nodehelix.io/privacy",
+  "mcpServers": {
+    "nodehelix": { "type": "http", "url": "https://nodehelix.io/mcp/cloud" }
+  }
+}

@@ -6,7 +6,7 @@ Official remote MCP server for [NodeHelix](https://nodehelix.io): deploy and man
 - **Cloud-only endpoint:** `https://nodehelix.io/mcp/cloud` (server management tools only)
 - **Auth:** OAuth 2.1 sign-in. You pick permissions and spend caps on the consent screen.
 - **Registry:** `io.nodehelix/nodehelix` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=nodehelix)
-- **Billing:** prepaid balance in Rupiah, topped up with QRIS or a bank Virtual Account. Live prices: [pricing.md](https://nodehelix.io/pricing.md)
+- **Billing:** prepaid balance in Rupiah, topped up by card, QRIS or Indonesian bank transfer. Live prices: [pricing.md](https://nodehelix.io/pricing.md)
 
 ## What you can do from chat
 
@@ -37,6 +37,29 @@ claude mcp add --transport http nodehelix https://nodehelix.io/mcp
 ```
 
 Then run `/mcp` inside Claude Code and sign in.
+
+### GitHub Copilot CLI
+
+```bash
+copilot plugin install MetatechID/nodehelix-mcp
+```
+
+### Claude Code plugin
+
+```
+/plugin marketplace add MetatechID/nodehelix-mcp
+/plugin install nodehelix@nodehelix
+```
+
+The plugin adds the server-management endpoint (`https://nodehelix.io/mcp/cloud`) and three skills:
+
+| Skill | What it does | Changes anything? |
+|---|---|---|
+| `plan-server-from-repo` | Works out the server your project needs and matches a plan | Only after you approve the plan and price |
+| `align-firewall-with-repo` | Compares open ports with what your project publishes | Only after you approve each rule |
+| `server-health-report` | Shows status, load, disk, exposure and expiry | No |
+
+Your code stays on your machine. The skills tell the assistant never to open `.env` files or private keys, and only tool arguments go to NodeHelix.
 
 ### ChatGPT
 
@@ -87,3 +110,7 @@ In Settings, open Connectors (developer mode), add a connector with the URL `htt
 Open a ticket in the [dashboard](https://nodehelix.io/dashboard) or use the contact form at [nodehelix.io](https://nodehelix.io).
 
 This repository holds documentation and registry metadata. The server itself is a hosted service operated by NodeHelix.
+
+## License
+
+The files in this repository are MIT licensed. The hosted NodeHelix service is covered by its own [terms](https://nodehelix.io/terms).

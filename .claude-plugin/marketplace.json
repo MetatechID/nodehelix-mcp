@@ -1,0 +1,12 @@
+{
+  "name": "nodehelix",
+  "description": "Official NodeHelix plugin for Claude Code.",
+  "owner": { "name": "NodeHelix by Metatech", "email": "support@nodehelix.io" },
+  "plugins": [
+    {
+      "name": "nodehelix",
+      "source": "./",
+      "description": "Host the project in your repository on a NodeHelix cloud server: server size and ports from the code, firewall check, and server health."
+    }
+  ]
+}

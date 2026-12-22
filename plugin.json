@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nodehelix",
+  "version": "1.0.0",
+  "description": "Host the project in your repository on a NodeHelix cloud server: work out the server size and ports from the code, compare the firewall with what the project needs, and check server health. Uses the hosted NodeHelix MCP server with OAuth sign-in.",
+  "author": {
+    "name": "NodeHelix by Metatech",
+    "email": "support@nodehelix.io",
+    "url": "https://nodehelix.io"
+  },
+  "homepage": "https://nodehelix.io/docs",
+  "repository": "https://github.com/MetatechID/nodehelix-mcp",
+  "license": "MIT",
+  "keywords": ["vps", "hosting", "deployment", "firewall", "server-management", "docker", "mcp", "oauth"]
+}
