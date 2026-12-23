@@ -1,5 +1,7 @@
 # NodeHelix MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-metatechid-nodehelix-mcp-f3ecb032/badge.svg)](https://www.tensorblock.co/mcp/servers/github-metatechid-nodehelix-mcp-f3ecb032)
+
 Official remote MCP server for [NodeHelix](https://nodehelix.io): deploy and manage cloud servers, generate AI video and images, and run chat models from Claude, ChatGPT, Claude Code, Cursor and other MCP clients.
 
 - **Endpoint:** `https://nodehelix.io/mcp` (Streamable HTTP, hosted, nothing to install)
